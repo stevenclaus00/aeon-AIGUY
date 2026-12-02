@@ -1,13 +1,11 @@
 HEARTBEAT_OK · STATUS_PAGE=OK. Nothing needs attention, so I sent no notification.
 
-- **Skills (P0):** Heartbeat is the only enabled skill. Its last run succeeded on 2026-11-30 with 0 consecutive failures and an 89% success rate. Nothing is failed, stuck, or degraded.
-- **PRs and issues (P1):** There are no open PRs and no urgent issues.
-- **Memory (P2):** `memory/MEMORY.md` has nothing flagged for follow-up.
-- **Missing skills (P3):** No other skill is enabled, so there is nothing to cross-check.
-- **Open issues:** `memory/issues/INDEX.md` lists none.
-- **Token pulse:** I left this section out because there is no `token-report` file.
+- **P0:** Heartbeat is the only skill in `memory/cron-state.json`, and it last succeeded on 2026-12-01 at 08:17 UTC. It has 0 consecutive failures and an 89% success rate. The old `install-skill` entry also shows no failures.
+- **P1:** The `gh pr list` and `gh issue list --label urgent` calls returned nothing.
+- **P2:** `memory/MEMORY.md` has no flagged follow-ups.
+- **P3:** Not applicable, because heartbeat is the only enabled skill with a schedule.
 
 ## Summary
-- Updated `docs/status.md` with the 2026-12-01 timestamp and heartbeat's last run time (2026-11-30 08:21 UTC). Overall status is 🟢 OK.
-- Created `memory/logs/2026-12-01.md` with the heartbeat entry.
-- No follow-up needed.
+- Rewrote `docs/status.md` with the 🟢 OK verdict, updated to 2026-12-02 08:03 UTC.
+- Created `memory/logs/2026-12-02.md` with the `### heartbeat` entry.
+- No follow-up is needed.
