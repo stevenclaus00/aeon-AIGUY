@@ -1,13 +1,12 @@
-HEARTBEAT_OK · STATUS_PAGE=OK
+HEARTBEAT_OK · STATUS_PAGE=OK. The fleet is healthy and I sent no notification.
 
-The fleet is healthy, so I sent no notification.
-
-- **Skills:** heartbeat is the only enabled skill. Its last run succeeded on 2026-12-10 at 08:12 UTC, with a 91% success rate and 0 consecutive failures.
-- **Repo:** there are no open PRs, no urgent issues, and no open entries in `memory/issues/INDEX.md`.
-- **Memory:** nothing in `memory/MEMORY.md` needs follow-up.
-- **Not shown on the status page:** the `install-skill` entry in cron-state isn't enabled in `aeon.yml`. There was also no token report, so I left out the Token pulse section.
+- **P0:** Heartbeat is the only enabled skill. Its last run succeeded on 2026-12-11, with a 91% success rate and 0 consecutive failures. No skills are failed or stuck.
+- **P1:** I ran `gh pr list` and `gh issue list --label urgent`. Both returned nothing.
+- **P2:** `memory/MEMORY.md` has no flagged follow-ups.
+- **P3:** No enabled skill is missing or overdue.
+- **Issues and token data:** `memory/issues/INDEX.md` has no open issues, and there is no token report, so the status page has no Token pulse section.
 
 ## Summary
-- Rewrote `docs/status.md` with Overall 🟢 OK and 0 open issues.
-- Added the heartbeat entry to `memory/logs/2026-12-11.md`.
-- No follow-up needed.
+- Rewrote `docs/status.md` with an overall status of 🟢 OK and an updated time of 2026-12-12 08:18 UTC.
+- Created `memory/logs/2026-12-12.md` with the heartbeat entry.
+- No follow-up actions are needed.
