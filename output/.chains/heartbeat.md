@@ -1,11 +1,12 @@
-HEARTBEAT_OK · STATUS_PAGE=OK. Nothing needed attention, so I sent no notification.
+HEARTBEAT_OK · STATUS_PAGE=OK
 
-- **Skills:** heartbeat is the only enabled skill. It last succeeded on 2026-12-17 08:17 UTC, with 67 successes in 73 runs (92%) and 0 consecutive failures. Its last failure was on 2026-11-05.
-- **PRs and issues:** there are no open PRs and no urgent issues. `memory/issues/INDEX.md` has no open issues.
-- **Memory:** `memory/MEMORY.md` has no follow-ups flagged.
-- **Scheduling:** no enabled skill is missing or overdue.
+Nothing needs attention, so I sent no notification.
+- **Skills:** heartbeat is the only enabled skill. Its last success was 2026-12-18 08:11 UTC, with a 92% success rate and 0 consecutive failures.
+- **Issues and PRs:** there are no open issues, no open PRs and no urgent issues.
+- **Memory:** `memory/MEMORY.md` has no flagged follow-ups.
+- **Token pulse:** I left this section out because there are no token-report files.
 
 ## Summary
-- Updated `docs/status.md`: set the timestamp to 2026-12-18 08:11 UTC and heartbeat's last run to 2026-12-17 08:17 UTC. The overall status is still 🟢 OK.
-- Created `memory/logs/2026-12-18.md` with the heartbeat entry.
-- No follow-ups needed.
+- Rewrote `docs/status.md` with the Overall status of 🟢 OK and the updated timestamp.
+- Created `memory/logs/2026-12-19.md` with the heartbeat entry.
+- No follow-up needed.
