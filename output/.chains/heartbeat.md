@@ -1,12 +1,14 @@
-HEARTBEAT_OK · STATUS_PAGE=OK. Nothing needs attention, so I sent no notification.
+HEARTBEAT_OK · STATUS_PAGE=OK
 
-- **Heartbeat:** its last run succeeded on 2026-12-23 08:15 UTC. It has 0 consecutive failures and a 92% success rate (73 of 79 runs).
-- **Other skills:** none are enabled, so there are no failed or stuck skills.
-- **Issues and PRs:** there are no open issues. I ran `gh pr list` and `gh issue list --label urgent`; the output showed no open PRs or urgent issues.
-- **Memory:** `memory/MEMORY.md` has no follow-ups flagged.
-- **Token pulse:** I left the section out because there are no token reports.
+The fleet is healthy, so I sent no notification.
+
+- **Skills:** heartbeat is the only enabled skill. Its last run on 2026-12-24 succeeded, with a 93% success rate (74 of 80) and 0 consecutive failures. install-skill is disabled and has no failures.
+- **P1:** `gh pr list` and `gh issue list --label urgent` printed nothing, so I treated both as empty.
+- **P2:** `memory/MEMORY.md` has no flagged follow-ups.
+- **P3:** No enabled skill is missing from `memory/cron-state.json`, and none is overdue.
+- **Issues:** There are no open issues.
 
 ## Summary
-- Rewrote `docs/status.md` with overall status 🟢 OK and the updated timestamp.
-- Created `memory/logs/2026-12-24.md` with the `### heartbeat` entry.
-- No follow-up needed.
+- Rewrote `docs/status.md` with 🟢 OK and an updated timestamp of 2026-12-25 08:16 UTC.
+- Created `memory/logs/2026-12-25.md` with the heartbeat entry.
+- No follow-up is needed.
