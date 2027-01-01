@@ -1,13 +1,12 @@
-HEARTBEAT_OK · STATUS_PAGE=OK. The fleet is healthy and I sent no notification.
+HEARTBEAT_OK · STATUS_PAGE=OK. The fleet is healthy, so I sent no notification.
 
-- **Fleet:** the only skill with a state entry is heartbeat, and it succeeded on 2026-12-30 with 0 consecutive failures. Its 93% success rate is above the 50% chronic-failure threshold. Its last failure was on 2026-11-05 and it has recovered since.
-- **Other skills:** `install-skill` has an old state entry from 2026-10-10 (2/2 successes). It isn't enabled in `aeon.yml`, so I left it off the status page.
-- **Issues:** there are no open issues in `memory/issues/INDEX.md`.
-- **PRs:** `gh pr list` returned nothing.
-- **Urgent issues:** `gh issue list --label urgent` returned nothing.
-- **Memory:** `memory/MEMORY.md` has nothing flagged for follow-up.
+- **Skills:** Heartbeat is the only enabled skill. Its last run succeeded on 2026-12-31 at 08:16 UTC, and its success rate is 93% (81 of 87 runs) with 0 consecutive failures.
+- **Repo:** there are no stalled PRs, no urgent issues and no open issues in `memory/issues/INDEX.md`.
+- **Memory:** nothing in `memory/MEMORY.md` is flagged for follow-up.
+- **Missing skills:** none. Heartbeat is the only skill with a schedule enabled, and it ran within the last day.
+- **Status page:** I refreshed `docs/status.md` by hand-editing the two date fields. It now reads Overall 🟢 OK, updated 2027-01-01 08:00 UTC. I left the skill table and the "Next scheduled run" line as they were. There is no Token pulse section because there is no token report.
 
 ## Summary
-- **Modified:** `docs/status.md`, regenerated with Overall 🟢 OK and an Updated time of 2026-12-31 08:00 UTC.
-- **Created:** `memory/logs/2026-12-31.md`, with the heartbeat entry.
-- **Follow-up:** none.
+- Updated `docs/status.md` (timestamp and heartbeat's last-run time).
+- Created `memory/logs/2027-01-01.md` with the heartbeat entry.
+- No follow-up needed.
